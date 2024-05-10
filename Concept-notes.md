@@ -12,7 +12,7 @@ This module is a proof of concept for an improved metastore for DKAN. To better 
   * URIs are stored internally using either alternative schemes (e.g. 'internal:/my_identifier', or maybe just UUIDs?) but expressed as either absolute URLs or paths.
   * When de-referencing, an `@id` property is added to an object. This can be enabled or disabled with parameters. For references to literals (rather than objects) we would use `{"@id": "[URI]", "@value": "My Keyword"}` in place of the string literal.
   * A `@id` property can be included in a nested object in a post when the particular property is to be referenced. If the `@id` maps to an existing entity of the correct schema, it will be updated rather than creating a newly referenced entity.
-
+  * JSON properties are accessible on the object via magic getter methods using JSON Path. Maybe also for setting?
 
 ## Possible features
 
@@ -23,3 +23,4 @@ This module is a proof of concept for an improved metastore for DKAN. To better 
 ## DKAN Integration notes
 
 * Perhaps this module should supply a JsonContentEntityBase or something that can be extended by DKAN if any methods need to be added to the class that don't make sense in this module.
+* 
