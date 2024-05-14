@@ -19,15 +19,17 @@ This module is a proof of concept for an improved metastore for DKAN. To better 
 
 ## Usage notes
 
-* Discourage using references for any properties that will be 
+* Discourage using references for any properties that will be changed often. We should not guarantee that referenced content will be revertible; references should be reserved for more taxonomic properties like `theme` or `publisher`, while `distribution` should be included directly inside the dataset.
 
-## Possible features
+## Possible features, questions
 
 * Schemas are also versionable
 * Entity has a "slug" field where a unique name can be assigned to the entity, which will be interchangeable with the UUID
 * Use core rest API?
+* Allow references to other Drupal entities? 
+* Should schemas be implemented as bundles? Do they have to be configuration entities or can they be defined in the codebase?
 
 ## DKAN Integration notes
 
 * Perhaps this module should supply a JsonContentEntityBase or something that can be extended by DKAN if any methods need to be added to the class that don't make sense in this module.
-* 
+* We should avoid any referencing in the downloadURL field or its equivalents. Let's decouple completely and 
