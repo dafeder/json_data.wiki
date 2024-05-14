@@ -27,7 +27,7 @@ This module is a proof of concept for an improved metastore for DKAN. To better 
 * Entity has a "slug" field where a unique name can be assigned to the entity, which will be interchangeable with the UUID
 * Use core rest API?
 * Allow references to other Drupal entities? 
-* Should schemas be implemented as bundles? Do they have to be configuration entities or can they be defined in the codebase?
+* Should schemas be implemented as bundles? Do they have to be configuration entities or can they be defined in the codebase? (UPDATE: looks like they can, see [here](https://www.drupal.org/docs/create-custom-content-types-with-bundle-classes).)
 
 ## DKAN Integration notes
 
